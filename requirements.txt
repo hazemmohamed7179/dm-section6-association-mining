@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy<2
+mlxtend==0.23.1
+plotly
+networkx
